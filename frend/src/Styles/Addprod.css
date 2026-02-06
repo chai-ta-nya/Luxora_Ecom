@@ -1,0 +1,27 @@
+.form { 
+    height: auto;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    max-width: 400px;
+    margin: auto;
+    margin-top: 5vh;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+  }
+  .form-page {
+    background-image: url('https://img.freepik.com/free-photo/flat-lay-paper-bags-chewing-gummies-blue-background_169016-19887.jpg?t=st=1745503074~exp=1745506674~hmac=84394dfea6bf500fb8455d603ae4887bc41fc8b867093872abbb647ef2ebc8ad&w=1380');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 75vh; /* This line makes sure the background fills the screen */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+  }
+  
+  

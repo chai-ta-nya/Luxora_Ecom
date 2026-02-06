@@ -1,0 +1,76 @@
+.cart-container {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+  }
+  
+  .cart-item {
+    display: flex;
+    align-items: center; /* vertical center alignment */
+    justify-content: flex-start;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    padding: 15px;
+    min-height: 140px; /* ensures enough height for vertical centering */
+  }
+  
+  
+  .cart-item img {
+    width: 120px;
+    height: 120px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-right: 20px;
+  }
+  .card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* centers content vertically */
+  }  
+  .card-body h5 {
+    margin: 0;
+    font-size: 1.3rem;
+    color: #2c3e50;
+  }
+  
+  .card-body p {
+    margin: 6px 0;
+    font-size: 1rem;
+  }
+  
+  .card-body button {
+    padding: 5px 10px !important;
+    margin: 0 5px !important;
+    border: none !important;
+    background-color: #3498db !important;
+    color: white !important;
+    font-weight: bold !important;
+    border-radius: 4px !important;
+    cursor: pointer !important;
+    width: 30px;
+}
+  
+  .card-body button:hover {
+    background-color: #2980b9 !important;
+  }
+  
+  .delete-button {
+    background-color: #e74c3c;
+    width: 100px !important;
+  }
+  
+  .delete-button:hover {
+    background-color: #c0392b;
+  }
+  
+  .cart-total {
+    text-align: right;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-top: 20px;
+  }
+  

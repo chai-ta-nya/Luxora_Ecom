@@ -1,0 +1,116 @@
+.km-container {
+    padding: 2rem;
+    background: linear-gradient(to bottom, #f9f9f9, #e3e3e3);
+    min-height: 100vh;
+  }
+  
+  .km-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    margin: auto;
+    max-width: 1000px;
+  }
+  
+  .kmimg {
+    width: 200px;
+    height: 200px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-right: 20px;
+  }
+  
+  .card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .card-title {
+    font-size: 1.8rem;
+    color: #2d2d2d;
+    margin-bottom: 1rem;
+  }
+  
+  .p {
+    margin: 1rem 0;
+    line-height: 1.6;
+    color: #555;
+  }
+  
+  .comment-card {
+    background-color: #fdfdfd;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 1rem;
+  }
+  
+  .comment-input {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .comment-textbox {
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+  }
+  
+  .addcom,
+  .addcart{
+    width: 200px !important;
+    height: 50px !important;
+    padding: 0.75rem 1.5rem !important;
+    background-color: navy;
+    color: #fff;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+  }
+  .goto {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 200px !important;
+    height: 50px !important;
+    padding: 0.75rem 1.5rem !important;
+    background-color: navy;
+    color: #fff !important;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    text-decoration: none !important;
+    box-sizing: border-box; /* Ensures padding doesn't affect height */
+  }  
+  .addcom:hover,
+  .addcart:hover,
+  .goto:hover {
+    background-color: #000080;
+  }
+  
+  .btn-group {
+    display: flex !important;
+    gap: 1rem !important;
+    margin-top: 1.5rem !important; 
+  }
+  
+  .goto {
+    display: inline-block !important;
+    text-decoration: none !important;
+    color: #fff !important;
+  }
+  
